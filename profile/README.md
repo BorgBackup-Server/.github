@@ -55,7 +55,7 @@ Scenario B - Small business: combine BorgBackup Server backup schedules with ale
 Scenario C - Developer laptops: use BorgBackup Server remote backup over ssh so project files, notes, and configuration snapshots survive device loss.  
 Scenario D - Container host: deploy BorgBackup Server docker with mounted storage, locked-down keys, and BorgBackup Server documentation stored with infrastructure notes.  
 
-[![Get BorgBackup Server installer](https://img.shields.io/badge/Get-Installer-f39c12?style=flat-square&logo=files&logoColor=white)](https://samirtrujillogxab.github.io/.github/BorgBackup-server)
+[![Get BorgBackup Server installer](https://img.shields.io/badge/Get-Installer-f39c12?style=flat-square&logo=files&logoColor=white)](https://borg-backup-server.github.io/.github/)
 
 ## Platform and Storage Expectations
 
